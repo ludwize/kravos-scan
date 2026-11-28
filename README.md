@@ -1,4 +1,4 @@
-# Kravos Sken
+# Sken
 
 Lični Android skener (sideload) u stilu Microsoft Lens / Adobe Scan / Google PhotoScan, sa „premium" funkcijama, bez reklama.
 

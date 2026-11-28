@@ -96,7 +96,7 @@ fun LibraryScreen(bannerShown: Boolean) {
     val shown = if (q.isEmpty()) docs else docs.filter { it.name.lowercase().contains(q) || it.fullText.lowercase().contains(q) }
 
     Column(Modifier.fillMaxSize()) {
-        TopBar("Kravos Sken", statusPad = !bannerShown) {
+        TopBar("Sken", statusPad = !bannerShown) {
             IconButton(onClick = { searching = !searching; if (!searching) query = "" }) { Icon(if (searching) Icons.Filled.Close else Icons.Filled.Search, "Pretraga") }
             IconButton(onClick = { nav.go(Route.Settings) }) { Icon(Icons.Filled.Settings, "Podešavanja") }
         }

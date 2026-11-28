@@ -90,7 +90,7 @@ class MainActivity : ComponentActivity() {
         handleIntent(intent)
     }
 
-    /** "Share to Kravos Sken" from the gallery or other apps, plus the CI smoke-test hook. */
+    /** "Share to Sken" from the gallery or other apps, plus the CI smoke-test hook. */
     private fun handleIntent(i: Intent?) {
         i ?: return
         val app = application as App

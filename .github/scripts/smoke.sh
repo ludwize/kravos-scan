@@ -131,9 +131,9 @@ tap_prefix "www.rts.rs"; shot 74-qr-link; back
 back; shot 75-library
 
 # pull the exported PDF for inspection
-adb shell ls "/sdcard/Download/Kravos Sken/" > "$OUT/downloads.txt" 2>&1
+adb shell ls "/sdcard/Download/Sken/" > "$OUT/downloads.txt" 2>&1
 F=$(adb shell ls "/sdcard/Download/Kravos\ Sken/" 2>/dev/null | tr -d '\r' | grep pdf | head -1)
-[ -n "$F" ] && adb pull "/sdcard/Download/Kravos Sken/$F" "$OUT/exported.pdf" > /dev/null 2>&1
+[ -n "$F" ] && adb pull "/sdcard/Download/Sken/$F" "$OUT/exported.pdf" > /dev/null 2>&1
 
 PID=$(adb shell pidof $PKG | tr -d '\r')
 echo "pid=$PID" > "$OUT/status.txt"

@@ -102,7 +102,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: Kravos Sken 1.0.${{ github.run_number }}
+          name: Sken 1.0.${{ github.run_number }}
           body: "Automatic build of ${{ github.sha }}"
           files: out/*.apk
 

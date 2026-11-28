@@ -85,25 +85,25 @@ object Exporter {
         return runCatching { ctx.startActivity(i); true }.getOrDefault(false)
     }
 
-    /** Saves into Downloads/Kravos Sken (visible in the Files app). Returns a human description. */
+    /** Saves into Downloads/Sken (visible in the Files app). Returns a human description. */
     suspend fun toDownloads(ctx: Context, files: List<File>, fmt: ExportFormat): String = withContext(Dispatchers.IO) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
-            val dir = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "Kravos Sken").apply { mkdirs() }
+            val dir = File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "Sken").apply { mkdirs() }
             files.forEach { it.copyTo(File(dir, it.name), overwrite = true) }
-            return@withContext "Sačuvano u Preuzimanja/Kravos Sken"
+            return@withContext "Sačuvano u Preuzimanja/Sken"
         }
         val cr = ctx.contentResolver
         for (f in files) {
             val v = ContentValues().apply {
                 put(MediaStore.Downloads.DISPLAY_NAME, f.name)
                 put(MediaStore.Downloads.MIME_TYPE, fmt.mime)
-                put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/Kravos Sken")
+                put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/Sken")
                 put(MediaStore.Downloads.IS_PENDING, 1)
             }
             val uri: Uri = cr.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v) ?: error("Ne mogu da upišem u Preuzimanja")
             cr.openOutputStream(uri)!!.use { o -> f.inputStream().use { it.copyTo(o) } }
             cr.update(uri, ContentValues().apply { put(MediaStore.Downloads.IS_PENDING, 0) }, null, null)
         }
-        if (files.size == 1) "Sačuvano: Preuzimanja/Kravos Sken/${files[0].name}" else "Sačuvano ${files.size} fajla u Preuzimanja/Kravos Sken"
+        if (files.size == 1) "Sačuvano: Preuzimanja/Sken/${files[0].name}" else "Sačuvano ${files.size} fajla u Preuzimanja/Sken"
     }
 }

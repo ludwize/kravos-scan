@@ -83,7 +83,7 @@ class PdfWriter(private val size: PageSize, private val glyphlessFont: ByteArray
         }
         set(pagesId, "<< /Type /Pages /Kids [${kids.joinToString(" ") { "$it 0 R" }}] /Count ${kids.size} >>")
         set(catalog, "<< /Type /Catalog /Pages $pagesId 0 R >>")
-        set(info, "<< /Producer (Kravos Sken) /Title ${pdfString(title)} >>")
+        set(info, "<< /Producer (Sken) /Title ${pdfString(title)} >>")
 
         val buf = ByteArrayOutputStream()
         buf.write("%PDF-1.5\n%âãÏÓ\n".toByteArray(Charsets.ISO_8859_1))
