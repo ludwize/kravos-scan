@@ -1,258 +1,271 @@
-46:11-16 19:23:40.642   521   800 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='net.kravos.scan, mAppProcessToken='null'}
-202:11-16 19:23:40.839   521   919 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.scan (target sdk:35) -> false
-207:11-16 19:23:40.853   521   919 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
-210:11-16 19:23:40.875   829   872 V WindowManagerShell: Transition requested: android.os.BinderProxy@cb6514c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} topActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} numActivities=1 lastActiveTime=41962 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@32df595} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{1a326aa net.kravos.scan.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-219:11-16 19:23:40.902   521  2840 D CoreBackPreview: Window{58b8ad5 u0 Splash Screen net.kravos.scan}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5eb93b6, mPriority=0, mIsAnimationCallback=false}
-285:11-16 19:23:40.979   521   539 V WindowManager: Sent Transition #6 createdAt=11-16 19:23:40.812 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} topActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} numActivities=1 lastActiveTime=41962 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{4b82a9a Task{8b53e65 #8 type=standard A=10192:net.kravos.scan}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{c813fcb net.kravos.scan.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-287:11-16 19:23:40.984   521   539 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{4b82a9a Task{8b53e65 #8 type=standard A=10192:net.kravos.scan}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x445638e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{67a33a8 Task{a8e5ea6 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xff975d3 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-311:11-16 19:23:41.032   521   550 I ActivityManager: Start proc 3403:net.kravos.scan/u0a192 for next-top-activity {net.kravos.scan/net.kravos.scan.ui.MainActivity}
-336:11-16 19:23:41.062   830   830 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: net.kravos.scan, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
-410:11-16 19:23:41.237  1039  1039 D CarrierSvcBindHelper: onPackageAdded: net.kravos.scan
-450:11-16 19:23:41.312  1039  1321 D ImsResolver: maybeAddedImsService, packageName: net.kravos.scan
-538:11-16 19:23:41.585  3403  3403 I net.kravos.scan: Using CollectorTypeCC GC.
-539:11-16 19:23:41.587  3403  3403 W net.kravos.scan: Unexpected CPU variant for x86: x86_64.
-540:11-16 19:23:41.587  3403  3403 W net.kravos.scan: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-625:11-16 19:23:41.748  3403  3403 E net.kravos.scan: Not starting debugger since process cannot load the jdwp agent.
-905:11-16 19:23:42.349  3403  3403 D nativeloader: Configuring clns-6 for other apk /data/app/~~PUTQVa2TP3BHHqjwsYvZRg==/net.kravos.scan-B_Q0a0khZKIDu_Zt8aMXGg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~PUTQVa2TP3BHHqjwsYvZRg==/net.kravos.scan-B_Q0a0khZKIDu_Zt8aMXGg==/lib/x86_64:/data/app/~~PUTQVa2TP3BHHqjwsYvZRg==/net.kravos.scan-B_Q0a0khZKIDu_Zt8aMXGg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.scan
-922:11-16 19:23:42.380  3403  3403 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.scan: false
-924:11-16 19:23:42.380  3403  3403 V GraphicsEnvironment: net.kravos.scan is not listed in per-application setting
-1529:11-16 19:23:43.147   521  2041 D CoreBackPreview: Window{bb1b8d6 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2352035, mPriority=0, mIsAnimationCallback=false}
-1840:11-16 19:23:43.587   521   539 I ActivityTaskManager: Displayed net.kravos.scan/.ui.MainActivity for user 0: +2s788ms
-1847:11-16 19:23:43.597   521  2781 I ImeTracker: net.kravos.scan:471f9032: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-1848:11-16 19:23:43.597   521  2781 I ImeTracker: net.kravos.scan:471f9032: onCancelled at PHASE_SERVER_SHOULD_HIDE
-1851:11-16 19:23:43.600  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-1862:11-16 19:23:43.614   521   536 W InputManager-JNI: Input channel object '58b8ad5 Splash Screen net.kravos.scan (client)' was disposed without first being removed with the input manager!
-1955:11-16 19:23:43.814  1039  1039 D CarrierSvcBindHelper: onPackageModified: net.kravos.scan
-2258:11-16 19:23:44.202  1039  1321 D ImsResolver: maybeAddedImsService, packageName: net.kravos.scan
-2335:11-16 19:23:44.289  1605  1605 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.scan], userId:[0], reason:[package is added.].
-3165:11-16 19:23:45.591  1445  1530 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.scan [CONTEXT service_id=258 ]
-4927:11-16 19:23:48.509  1605  1605 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.scan.
-4928:11-16 19:23:48.509  1605  3753 I AiAiEcho: AppIndexer Package:[net.kravos.scan] UserProfile:[0] Enabled:[true].
-4929:11-16 19:23:48.509  1605  3753 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.scan], userId:[0], reason:[package is updated.].
-5261:11-16 19:23:48.760  3403  4205 D ProfileInstaller: Installing profile for net.kravos.scan
-6103:11-16 19:23:50.015   521   536 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
-6104:11-16 19:23:50.015   829   872 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity}
-6607:11-16 19:23:51.917  3403  3484 I net.kravos.scan: Background concurrent copying GC freed 262(69KB) AllocSpace objects, 5(74MB) LOS objects, 50% free, 19MB/38MB, paused 17us,10us total 333.354ms
-6785:11-16 19:23:52.524  3403  3662 I Tesseract(native): Initialized Tesseract API with language=srp+srp_latn+eng
-6979:11-16 19:23:53.168  3403  3484 W net.kravos.scan: Suspending all threads took: 13.404ms
-6980:11-16 19:23:53.169  3403  3484 I net.kravos.scan: Background young concurrent copying GC freed 1203(136KB) AllocSpace objects, 2(40KB) LOS objects, 0% free, 76MB/76MB, paused 11us,13.576ms total 59.398ms
-7058:11-16 19:23:53.481  3403  3484 I net.kravos.scan: Background concurrent copying GC freed 197(22KB) AllocSpace objects, 8(48MB) LOS objects, 41% free, 34MB/58MB, paused 16.272ms,32us total 308.620ms
-7262:11-16 19:23:54.864  3403  3484 I net.kravos.scan: Background young concurrent copying GC freed 3541(269KB) AllocSpace objects, 7(18MB) LOS objects, 27% free, 42MB/58MB, paused 441us,11us total 130.359ms
-7500:11-16 19:23:55.660  3403  3484 I net.kravos.scan: Background concurrent copying GC freed 1905(163KB) AllocSpace objects, 10(41MB) LOS objects, 49% free, 16MB/32MB, paused 6.758ms,17us total 91.266ms
-7716:11-16 19:23:56.289  3403  3484 I net.kravos.scan: Background concurrent copying GC freed 55(45KB) AllocSpace objects, 2(8104KB) LOS objects, 33% free, 47MB/71MB, paused 1.898ms,449us total 196.871ms
-8122:11-16 19:23:57.441  3403  3484 I net.kravos.scan: Background concurrent copying GC freed 170(21KB) AllocSpace objects, 3(10MB) LOS objects, 25% free, 70MB/94MB, paused 10us,7us total 174.221ms
-8366:11-16 19:23:58.552  3403  3662 I KravosScan: OCR r_91b71563_31367.jpg: 389 chars, 61 words, langs=[srp, srp_latn, eng]
-8753:11-16 19:23:59.386  3403  3661 I Tesseract(native): Initialized Tesseract API with language=srp+srp_latn+eng
-9036:11-16 19:24:03.606  3403  3661 I KravosScan: OCR r_22c95935_37356.jpg: 202 chars, 17 words, langs=[srp, srp_latn, eng]
-29547:11-16 19:25:20.717  5264  5264 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-29548:11-16 19:25:20.729  5264  5264 I AndroidRuntime: Using default boot image
-29549:11-16 19:25:20.729  5264  5264 I AndroidRuntime: Leaving lock profiling enabled
-29562:11-16 19:25:20.872  5264  5264 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-29625:11-16 19:25:21.932  5264  5264 D AndroidRuntime: Shutting down VM
-29754:11-16 19:25:27.034  5310  5310 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-29755:11-16 19:25:27.037  5310  5310 I AndroidRuntime: Using default boot image
-29756:11-16 19:25:27.037  5310  5310 I AndroidRuntime: Leaving lock profiling enabled
-29769:11-16 19:25:27.119  5310  5310 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-29824:11-16 19:25:28.153  5310  5310 D AndroidRuntime: Shutting down VM
-29921:11-16 19:25:38.270  5348  5348 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-29922:11-16 19:25:38.274  5348  5348 I AndroidRuntime: Using default boot image
-29923:11-16 19:25:38.274  5348  5348 I AndroidRuntime: Leaving lock profiling enabled
-29950:11-16 19:25:38.370  5348  5348 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-30194:11-16 19:25:39.415  5348  5348 D AndroidRuntime: Shutting down VM
-30358:11-16 19:25:49.511  5391  5391 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-30359:11-16 19:25:49.515  5391  5391 I AndroidRuntime: Using default boot image
-30360:11-16 19:25:49.515  5391  5391 I AndroidRuntime: Leaving lock profiling enabled
-30373:11-16 19:25:49.598  5391  5391 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-30425:11-16 19:25:50.631  5391  5391 D AndroidRuntime: Shutting down VM
-30758:11-16 19:26:00.728  5443  5443 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-30759:11-16 19:26:00.731  5443  5443 I AndroidRuntime: Using default boot image
-30760:11-16 19:26:00.731  5443  5443 I AndroidRuntime: Leaving lock profiling enabled
-30773:11-16 19:26:00.812  5443  5443 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-30821:11-16 19:26:01.835  5443  5443 D AndroidRuntime: Shutting down VM
-30906:11-16 19:26:02.729   521  1761 D CoreBackPreview: Window{65c19dd u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@48576d9, mPriority=0, mIsAnimationCallback=false}
-30907:11-16 19:26:02.884   521  1761 I ImeTracker: net.kravos.scan:c61c1e61: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-30908:11-16 19:26:02.884   521  1761 I ImeTracker: net.kravos.scan:c61c1e61: onCancelled at PHASE_SERVER_SHOULD_HIDE
-30911:11-16 19:26:02.889  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-31030:11-16 19:26:08.875   521  1761 D CoreBackPreview: Window{65c19dd u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
-31031:11-16 19:26:08.879   521  1761 W InputManager-JNI: Input channel object '65c19dd net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-31033:11-16 19:26:08.896  3403  3483 I net.kravos.scan: Compiler allocated 4752KB to compile void B2.j5.b(java.lang.String, P.p, int)
-31034:11-16 19:26:08.908   521  1918 I ImeTracker: net.kravos.scan:2da064ee: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-31035:11-16 19:26:08.908   521  1918 I ImeTracker: net.kravos.scan:2da064ee: onCancelled at PHASE_SERVER_SHOULD_HIDE
-31038:11-16 19:26:08.910  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-31049:11-16 19:26:10.948  5498  5498 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-31050:11-16 19:26:10.951  5498  5498 I AndroidRuntime: Using default boot image
-31051:11-16 19:26:10.951  5498  5498 I AndroidRuntime: Leaving lock profiling enabled
-31064:11-16 19:26:11.036  5498  5498 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-31116:11-16 19:26:12.064  5498  5498 D AndroidRuntime: Shutting down VM
-31210:11-16 19:26:21.200  5533  5533 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-31211:11-16 19:26:21.204  5533  5533 I AndroidRuntime: Using default boot image
-31212:11-16 19:26:21.204  5533  5533 I AndroidRuntime: Leaving lock profiling enabled
-31225:11-16 19:26:21.288  5533  5533 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-31287:11-16 19:26:22.321  5533  5533 D AndroidRuntime: Shutting down VM
-31374:11-16 19:26:31.221  5585  5585 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-31375:11-16 19:26:31.224  5585  5585 I AndroidRuntime: Using default boot image
-31376:11-16 19:26:31.224  5585  5585 I AndroidRuntime: Leaving lock profiling enabled
-31389:11-16 19:26:31.305  5585  5585 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-31490:11-16 19:26:32.336  5585  5585 D AndroidRuntime: Shutting down VM
-31526:11-16 19:26:40.433  5612  5612 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-31527:11-16 19:26:40.436  5612  5612 I AndroidRuntime: Using default boot image
-31528:11-16 19:26:40.436  5612  5612 I AndroidRuntime: Leaving lock profiling enabled
-31541:11-16 19:26:40.519  5612  5612 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-31599:11-16 19:26:41.548  5612  5612 D AndroidRuntime: Shutting down VM
-31678:11-16 19:26:42.483  3403  3484 W net.kravos.scan: Cleared Reference was only reachable from finalizer (only reported once)
-31712:11-16 19:26:43.147   521   539 V WindowManager:     info={id=8 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{67a33a8 Task{a8e5ea6 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xff975d3 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{4b82a9a Task{8b53e65 #8 type=standard A=10192:net.kravos.scan}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x445638e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{55ca317 token=android.os.Binder@1591b96})/@0x4188e52 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-31829:11-16 19:26:53.662  5659  5659 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-31830:11-16 19:26:53.666  5659  5659 I AndroidRuntime: Using default boot image
-31831:11-16 19:26:53.666  5659  5659 I AndroidRuntime: Leaving lock profiling enabled
-31844:11-16 19:26:53.749  5659  5659 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-31894:11-16 19:26:54.771  5659  5659 D AndroidRuntime: Shutting down VM
-32026:11-16 19:26:55.670   521  2039 D CoreBackPreview: Window{4e9abd7 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e40130, mPriority=0, mIsAnimationCallback=false}
-32028:11-16 19:26:55.813   521  3081 I ImeTracker: net.kravos.scan:e51b31aa: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-32029:11-16 19:26:55.813   521  3081 I ImeTracker: net.kravos.scan:e51b31aa: onCancelled at PHASE_SERVER_SHOULD_HIDE
-32032:11-16 19:26:55.816  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-32067:11-16 19:27:01.878  5690  5690 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-32068:11-16 19:27:01.882  5690  5690 I AndroidRuntime: Using default boot image
-32069:11-16 19:27:01.882  5690  5690 I AndroidRuntime: Leaving lock profiling enabled
-32082:11-16 19:27:01.965  5690  5690 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-32134:11-16 19:27:03.014  5690  5690 D AndroidRuntime: Shutting down VM
-32215:11-16 19:27:03.906  1589  1628 W MediaProvider: Ignoring mutation of date_expires from net.kravos.scan
-32220:11-16 19:27:03.928   521  2058 W InputManager-JNI: Input channel object '4e9abd7 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-32222:11-16 19:27:03.932   521   592 D CoreBackPreview: Window{4e9abd7 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity EXITING}: Setting back callback null
-32226:11-16 19:27:04.009   521   592 I ImeTracker: net.kravos.scan:86d701c8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-32227:11-16 19:27:04.009   521   592 I ImeTracker: net.kravos.scan:86d701c8: onCancelled at PHASE_SERVER_SHOULD_HIDE
-32230:11-16 19:27:04.011  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-32320:11-16 19:27:17.128  5730  5730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-32321:11-16 19:27:17.131  5730  5730 I AndroidRuntime: Using default boot image
-32322:11-16 19:27:17.131  5730  5730 I AndroidRuntime: Leaving lock profiling enabled
-32335:11-16 19:27:17.213  5730  5730 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-32391:11-16 19:27:18.238  5730  5730 D AndroidRuntime: Shutting down VM
-32529:11-16 19:27:21.603  5757  5757 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-32530:11-16 19:27:21.606  5757  5757 I AndroidRuntime: Using default boot image
-32531:11-16 19:27:21.606  5757  5757 I AndroidRuntime: Leaving lock profiling enabled
-32544:11-16 19:27:21.688  5757  5757 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-32600:11-16 19:27:22.709  5757  5757 D AndroidRuntime: Shutting down VM
-32674:11-16 19:27:26.083  5782  5782 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-32675:11-16 19:27:26.087  5782  5782 I AndroidRuntime: Using default boot image
-32676:11-16 19:27:26.087  5782  5782 I AndroidRuntime: Leaving lock profiling enabled
-32689:11-16 19:27:26.171  5782  5782 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-32748:11-16 19:27:27.193  5782  5782 D AndroidRuntime: Shutting down VM
-32835:11-16 19:27:34.299  5817  5817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-32836:11-16 19:27:34.303  5817  5817 I AndroidRuntime: Using default boot image
-32837:11-16 19:27:34.303  5817  5817 I AndroidRuntime: Leaving lock profiling enabled
-32850:11-16 19:27:34.386  5817  5817 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-32901:11-16 19:27:35.405  5817  5817 D AndroidRuntime: Shutting down VM
-32983:11-16 19:27:38.768  5841  5841 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-32984:11-16 19:27:38.772  5841  5841 I AndroidRuntime: Using default boot image
-32985:11-16 19:27:38.772  5841  5841 I AndroidRuntime: Leaving lock profiling enabled
-32998:11-16 19:27:38.854  5841  5841 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-33045:11-16 19:27:39.879  5841  5841 D AndroidRuntime: Shutting down VM
-33146:11-16 19:27:47.103  5878  5878 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-33147:11-16 19:27:47.107  5878  5878 I AndroidRuntime: Using default boot image
-33148:11-16 19:27:47.107  5878  5878 I AndroidRuntime: Leaving lock profiling enabled
-33161:11-16 19:27:47.189  5878  5878 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-33207:11-16 19:27:48.209  5878  5878 D AndroidRuntime: Shutting down VM
-33290:11-16 19:27:53.126  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-33304:11-16 19:27:56.324  5911  5911 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-33305:11-16 19:27:56.327  5911  5911 I AndroidRuntime: Using default boot image
-33306:11-16 19:27:56.327  5911  5911 I AndroidRuntime: Leaving lock profiling enabled
-33319:11-16 19:27:56.409  5911  5911 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-33432:11-16 19:27:57.433  5911  5911 D AndroidRuntime: Shutting down VM
-33566:11-16 19:28:02.395  5953  5953 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-33567:11-16 19:28:02.399  5953  5953 I AndroidRuntime: Using default boot image
-33568:11-16 19:28:02.399  5953  5953 I AndroidRuntime: Leaving lock profiling enabled
-33581:11-16 19:28:02.480  5953  5953 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-33638:11-16 19:28:03.499  5953  5953 D AndroidRuntime: Shutting down VM
-34918:11-16 19:28:12.606  6010  6010 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-34919:11-16 19:28:12.610  6010  6010 I AndroidRuntime: Using default boot image
-34920:11-16 19:28:12.610  6010  6010 I AndroidRuntime: Leaving lock profiling enabled
-34933:11-16 19:28:12.692  6010  6010 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-34985:11-16 19:28:13.714  6010  6010 D AndroidRuntime: Shutting down VM
-35063:11-16 19:28:14.599   521  2058 D CoreBackPreview: Window{3e9ca44 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9db46b0, mPriority=0, mIsAnimationCallback=false}
-35066:11-16 19:28:14.629   521  2058 I ImeTracker: net.kravos.scan:5bdb5ce3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35067:11-16 19:28:14.629   521  2058 I ImeTracker: net.kravos.scan:5bdb5ce3: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35070:11-16 19:28:14.630  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35085:11-16 19:28:19.800  6040  6040 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-35086:11-16 19:28:19.804  6040  6040 I AndroidRuntime: Using default boot image
-35087:11-16 19:28:19.804  6040  6040 I AndroidRuntime: Leaving lock profiling enabled
-35100:11-16 19:28:19.885  6040  6040 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-35165:11-16 19:28:20.934  6040  6040 D AndroidRuntime: Shutting down VM
-35234:11-16 19:28:21.824   521  2061 D CoreBackPreview: Window{3e9ca44 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
-35235:11-16 19:28:21.826   521  2061 W InputManager-JNI: Input channel object '3e9ca44 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-35238:11-16 19:28:21.858   521   535 I ImeTracker: net.kravos.scan:e59a0eb3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35239:11-16 19:28:21.858   521   535 I ImeTracker: net.kravos.scan:e59a0eb3: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35242:11-16 19:28:21.861  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35252:11-16 19:28:24.914  6069  6069 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-35253:11-16 19:28:24.918  6069  6069 I AndroidRuntime: Using default boot image
-35254:11-16 19:28:24.918  6069  6069 I AndroidRuntime: Leaving lock profiling enabled
-35267:11-16 19:28:25.000  6069  6069 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-35329:11-16 19:28:26.026  6069  6069 D AndroidRuntime: Shutting down VM
-35401:11-16 19:28:26.901  3403  3403 W KravosScan: scanner unavailable
-35402:11-16 19:28:26.901  3403  3403 W KravosScan: S2.a: Feature not available in the current version of the Google Play services
-35403:11-16 19:28:26.901  3403  3403 W KravosScan: 	at i3.b.a(Unknown Source:319)
-35404:11-16 19:28:26.901  3403  3403 W KravosScan: 	at Z3.r.m(Unknown Source:35)
-35405:11-16 19:28:26.901  3403  3403 W KravosScan: 	at r3.a.r(Unknown Source:8)
-35406:11-16 19:28:26.901  3403  3403 W KravosScan: 	at I3.D.run(Unknown Source:106)
-35407:11-16 19:28:26.901  3403  3403 W KravosScan: 	at A0.r0.E(Unknown Source:23)
-35408:11-16 19:28:26.901  3403  3403 W KravosScan: 	at A0.q0.run(Unknown Source:2)
-35409:11-16 19:28:26.901  3403  3403 W KravosScan: 	at android.os.Handler.handleCallback(Handler.java:958)
-35410:11-16 19:28:26.901  3403  3403 W KravosScan: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-35411:11-16 19:28:26.901  3403  3403 W KravosScan: 	at android.os.Looper.loopOnce(Looper.java:205)
-35412:11-16 19:28:26.901  3403  3403 W KravosScan: 	at android.os.Looper.loop(Looper.java:294)
-35413:11-16 19:28:26.901  3403  3403 W KravosScan: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
-35414:11-16 19:28:26.901  3403  3403 W KravosScan: 	at java.lang.reflect.Method.invoke(Native Method)
-35415:11-16 19:28:26.901  3403  3403 W KravosScan: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-35416:11-16 19:28:26.901  3403  3403 W KravosScan: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
-35489:11-16 19:28:40.513   829   872 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity}
-35490:11-16 19:28:40.513   521  2061 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
-35508:11-16 19:28:40.681  3403  5338 I KravosScan: smoke QR decoded 1: https://www.bancaintesa.rs@login-verify.example.com/potvrda
-35522:11-16 19:28:40.718   521  2061 D CoreBackPreview: Window{7e73714 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@38ab080, mPriority=0, mIsAnimationCallback=false}
-35523:11-16 19:28:40.759   521  2038 I ImeTracker: net.kravos.scan:61fb10b0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35524:11-16 19:28:40.759   521  2038 I ImeTracker: net.kravos.scan:61fb10b0: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35527:11-16 19:28:40.761  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35546:11-16 19:28:50.691   521  2038 D CoreBackPreview: Window{7e73714 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
-35547:11-16 19:28:50.695   521  2038 W InputManager-JNI: Input channel object '7e73714 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-35549:11-16 19:28:50.725   521  2038 I ImeTracker: net.kravos.scan:a855cf19: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35550:11-16 19:28:50.725   521  2038 I ImeTracker: net.kravos.scan:a855cf19: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35553:11-16 19:28:50.727  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35568:11-16 19:28:52.873  6142  6142 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-35569:11-16 19:28:52.876  6142  6142 I AndroidRuntime: Using default boot image
-35570:11-16 19:28:52.876  6142  6142 I AndroidRuntime: Leaving lock profiling enabled
-35583:11-16 19:28:52.960  6142  6142 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-35645:11-16 19:28:54.003  6142  6142 D AndroidRuntime: Shutting down VM
-35717:11-16 19:28:54.886   521  3081 D CoreBackPreview: Window{181dde9 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e916fa5, mPriority=0, mIsAnimationCallback=false}
-35718:11-16 19:28:54.925   521  3081 I ImeTracker: net.kravos.scan:b36fe8bd: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35719:11-16 19:28:54.925   521  3081 I ImeTracker: net.kravos.scan:b36fe8bd: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35722:11-16 19:28:54.930  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35735:11-16 19:28:59.042   521  3081 D CoreBackPreview: Window{181dde9 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
-35736:11-16 19:28:59.045   521  2812 W InputManager-JNI: Input channel object '181dde9 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-35738:11-16 19:28:59.075   521  3081 I ImeTracker: net.kravos.scan:179558c6: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35739:11-16 19:28:59.075   521  3081 I ImeTracker: net.kravos.scan:179558c6: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35742:11-16 19:28:59.078  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35756:11-16 19:29:01.111  6177  6177 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-35757:11-16 19:29:01.115  6177  6177 I AndroidRuntime: Using default boot image
-35758:11-16 19:29:01.115  6177  6177 I AndroidRuntime: Leaving lock profiling enabled
-35771:11-16 19:29:01.199  6177  6177 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-35818:11-16 19:29:02.216  6177  6177 D AndroidRuntime: Shutting down VM
-35901:11-16 19:29:03.102   521  3081 D CoreBackPreview: Window{530d292 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@28585de, mPriority=0, mIsAnimationCallback=false}
-35902:11-16 19:29:03.147   521  3081 I ImeTracker: net.kravos.scan:412db3d1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35903:11-16 19:29:03.147   521  3081 I ImeTracker: net.kravos.scan:412db3d1: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35906:11-16 19:29:03.149  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35919:11-16 19:29:07.258   521  3081 D CoreBackPreview: Window{530d292 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
-35920:11-16 19:29:07.262   521  3081 W InputManager-JNI: Input channel object '530d292 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-35922:11-16 19:29:07.292   521  2812 I ImeTracker: net.kravos.scan:e5bde6e9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-35923:11-16 19:29:07.292   521  2812 I ImeTracker: net.kravos.scan:e5bde6e9: onCancelled at PHASE_SERVER_SHOULD_HIDE
-35926:11-16 19:29:07.294  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-35944:11-16 19:29:09.323  6213  6213 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-35946:11-16 19:29:09.327  6213  6213 I AndroidRuntime: Using default boot image
-35947:11-16 19:29:09.327  6213  6213 I AndroidRuntime: Leaving lock profiling enabled
-35960:11-16 19:29:09.410  6213  6213 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-36014:11-16 19:29:10.449  6213  6213 D AndroidRuntime: Shutting down VM
-36092:11-16 19:29:11.334   521  2039 D CoreBackPreview: Window{bba3777 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e10d413, mPriority=0, mIsAnimationCallback=false}
-36093:11-16 19:29:11.378   521  2058 I ImeTracker: net.kravos.scan:2ff0d080: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-36094:11-16 19:29:11.378   521  2058 I ImeTracker: net.kravos.scan:2ff0d080: onCancelled at PHASE_SERVER_SHOULD_HIDE
-36097:11-16 19:29:11.380  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
-36114:11-16 19:29:15.494   521  2058 D CoreBackPreview: Window{bba3777 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
-36115:11-16 19:29:15.496   521  2058 W InputManager-JNI: Input channel object 'bba3777 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-36117:11-16 19:29:15.525   521  2058 I ImeTracker: net.kravos.scan:24945664: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-36118:11-16 19:29:15.525   521  2058 I ImeTracker: net.kravos.scan:24945664: onCancelled at PHASE_SERVER_SHOULD_HIDE
-36121:11-16 19:29:15.527  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+74:11-28 20:39:35.178   519   889 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.scan (target sdk:35) -> false
+76:11-28 20:39:35.184   832   862 V WindowManagerShell: Transition requested: android.os.BinderProxy@e5f6952 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} topActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} numActivities=1 lastActiveTime=40519 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@8230423} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{83d9d20 net.kravos.scan.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+77:11-28 20:39:35.185   519   889 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+87:11-28 20:39:35.214   519  2027 D CoreBackPreview: Window{5408e64 u0 Splash Screen net.kravos.scan}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@446a582, mPriority=0, mIsAnimationCallback=false}
+117:11-28 20:39:35.264   519   538 V WindowManager: Sent Transition #6 createdAt=11-28 20:39:35.164 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} topActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity} numActivities=1 lastActiveTime=40519 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{78c74e7 Task{b4e8121 #8 type=standard A=10192:net.kravos.scan}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4165894 net.kravos.scan.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+125:11-28 20:39:35.266   519   538 V WindowManager:     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{78c74e7 Task{b4e8121 #8 type=standard A=10192:net.kravos.scan}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x997b30b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{2f8ff3d Task{9a28336 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x7ce3ddd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+297:11-28 20:39:35.478   519   551 I ActivityManager: Start proc 3424:net.kravos.scan/u0a192 for next-top-activity {net.kravos.scan/net.kravos.scan.ui.MainActivity}
+329:11-28 20:39:35.618  3424  3424 I net.kravos.scan: Using CollectorTypeCC GC.
+330:11-28 20:39:35.619  3424  3424 W net.kravos.scan: Unexpected CPU variant for x86: x86_64.
+331:11-28 20:39:35.619  3424  3424 W net.kravos.scan: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+332:11-28 20:39:35.621  3424  3424 E net.kravos.scan: Not starting debugger since process cannot load the jdwp agent.
+355:11-28 20:39:35.663  3424  3424 D nativeloader: Configuring clns-6 for other apk /data/app/~~68GS4n8GiRzsCfymCMXNVQ==/net.kravos.scan-gDSirNJGpPkdxk-J6YsysQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~68GS4n8GiRzsCfymCMXNVQ==/net.kravos.scan-gDSirNJGpPkdxk-J6YsysQ==/lib/x86_64:/data/app/~~68GS4n8GiRzsCfymCMXNVQ==/net.kravos.scan-gDSirNJGpPkdxk-J6YsysQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/net.kravos.scan
+359:11-28 20:39:35.669  3424  3424 V GraphicsEnvironment: ANGLE GameManagerService for net.kravos.scan: false
+360:11-28 20:39:35.669  3424  3424 V GraphicsEnvironment: net.kravos.scan is not listed in per-application setting
+933:11-28 20:39:36.054   519  1099 D CoreBackPreview: Window{7f238ad u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5cd9749, mPriority=0, mIsAnimationCallback=false}
+1310:11-28 20:39:36.869   519   538 I ActivityTaskManager: Displayed net.kravos.scan/.ui.MainActivity for user 0: +1s706ms
+1319:11-28 20:39:36.907   519  2588 D CoreBackPreview: Window{5408e64 u0 Splash Screen net.kravos.scan EXITING}: Setting back callback null
+1320:11-28 20:39:36.909   519  1099 W InputManager-JNI: Input channel object '5408e64 Splash Screen net.kravos.scan (client)' was disposed without first being removed with the input manager!
+1353:11-28 20:39:36.956   519   918 I ImeTracker: net.kravos.scan:532b6a1b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+1354:11-28 20:39:36.956   519   918 I ImeTracker: net.kravos.scan:532b6a1b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+1630:11-28 20:39:37.027  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+2134:11-28 20:39:37.955   519   549 E AppHibernationService: Package net.kravos.scan is not installed for user 0
+2135:11-28 20:39:37.955   519   549 E AppHibernationService: Package net.kravos.scan is not installed for any user
+2136:11-28 20:39:37.955   519   549 E AppHibernationService: Package net.kravos.scan is not installed for user 0
+2137:11-28 20:39:37.955   519   549 E AppHibernationService: Package net.kravos.scan is not installed for any user
+2480:11-28 20:39:38.708   519   803 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='net.kravos.scan, mAppProcessToken='null'}
+2534:11-28 20:39:38.777   519  2999 W InputManager-JNI: Input channel object '7f238ad net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+2538:11-28 20:39:38.782   519  2175 I WindowManager: setOnBackInvokedCallback(): No window state for package:net.kravos.scan
+2547:11-28 20:39:38.809   519  2175 D CoreBackPreview: Window{3bfbf1a u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@835f147, mPriority=0, mIsAnimationCallback=false}
+2610:11-28 20:39:38.922   519  2993 I WindowManager: finishDrawing of relaunch: Window{3bfbf1a u0 net.kravos.scan/net.kravos.scan.ui.MainActivity} 154ms
+2619:11-28 20:39:38.946   519   594 I ImeTracker: net.kravos.scan:4149605b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+2620:11-28 20:39:38.946   519   594 I ImeTracker: net.kravos.scan:4149605b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+2625:11-28 20:39:38.953  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+2730:11-28 20:39:39.104  1045  1045 D CarrierSvcBindHelper: onPackageAdded: net.kravos.scan
+3235:11-28 20:39:39.796  1045  1319 D ImsResolver: maybeAddedImsService, packageName: net.kravos.scan
+3867:11-28 20:39:40.698  1045  1045 D CarrierSvcBindHelper: onPackageModified: net.kravos.scan
+3963:11-28 20:39:40.778  1045  1319 D ImsResolver: maybeAddedImsService, packageName: net.kravos.scan
+4069:11-28 20:39:40.955  3424  3958 D ProfileInstaller: Installing profile for net.kravos.scan
+4770:11-28 20:39:42.474  1617  1617 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.scan], userId:[0], reason:[package is added.].
+4879:11-28 20:39:42.715   834   834 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: net.kravos.scan, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+5113:11-28 20:39:43.054  1617  1617 I AiAiEcho: AppFetcherImpl onPackageChanged net.kravos.scan.
+5114:11-28 20:39:43.055  1617  2609 I AiAiEcho: AppIndexer Package:[net.kravos.scan] UserProfile:[0] Enabled:[true].
+5115:11-28 20:39:43.055  1617  2609 I AiAiEcho: AppFetcherImplV2 updateApps package:[net.kravos.scan], userId:[0], reason:[package is updated.].
+5406:11-28 20:39:43.546   519   887 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+5409:11-28 20:39:43.557   832   862 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity}
+5703:11-28 20:39:44.369  1464  1582 I BlockstoreStorage: Clearing Blockstore Data for package net.kravos.scan [CONTEXT service_id=258 ]
+5710:11-28 20:39:44.390  3424  3440 W net.kravos.scan: Cleared Reference was only reachable from finalizer (only reported once)
+5712:11-28 20:39:44.391  3424  3440 I net.kravos.scan: Background concurrent copying GC freed 127427(4247KB) AllocSpace objects, 9(272KB) LOS objects, 32% free, 49MB/73MB, paused 31us,14us total 105.533ms
+6222:11-28 20:39:47.128  3424  3583 I Tesseract(native): Initialized Tesseract API with language=srp+srp_latn+eng
+6226:11-28 20:39:47.391  3424  3440 I net.kravos.scan: Background concurrent copying GC freed 27(32KB) AllocSpace objects, 3(18MB) LOS objects, 31% free, 52MB/76MB, paused 52us,21us total 153.706ms
+6475:11-28 20:39:49.009  3424  3440 I net.kravos.scan: Background concurrent copying GC freed 200(39KB) AllocSpace objects, 8(48MB) LOS objects, 41% free, 34MB/58MB, paused 25.241ms,138us total 307.771ms
+6912:11-28 20:39:51.203  3424  3440 I net.kravos.scan: Background concurrent copying GC freed 1891(149KB) AllocSpace objects, 11(47MB) LOS objects, 49% free, 16MB/32MB, paused 3.538ms,33us total 236.153ms
+7300:11-28 20:39:52.193  3424  3440 I net.kravos.scan: Background concurrent copying GC freed 192(37KB) AllocSpace objects, 2(8104KB) LOS objects, 25% free, 70MB/94MB, paused 16us,9us total 148.708ms
+7862:11-28 20:39:53.087  3424  3583 I KravosScan: OCR r_5127ffc9_385617.jpg: 389 chars, 61 words, langs=[srp, srp_latn, eng]
+7881:11-28 20:39:53.288  3424  3440 I net.kravos.scan: Background concurrent copying GC freed 3529(177KB) AllocSpace objects, 2(66MB) LOS objects, 26% free, 66MB/90MB, paused 215us,34us total 126.064ms
+7903:11-28 20:39:53.733  3424  4353 I Tesseract(native): Initialized Tesseract API with language=srp+srp_latn+eng
+8056:11-28 20:39:56.527  3424  4353 I KravosScan: OCR r_784212e9_392070.jpg: 202 chars, 17 words, langs=[srp, srp_latn, eng]
+49453:11-28 20:41:14.181  5954  5954 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+49454:11-28 20:41:14.196  5954  5954 I AndroidRuntime: Using default boot image
+49455:11-28 20:41:14.196  5954  5954 I AndroidRuntime: Leaving lock profiling enabled
+49468:11-28 20:41:14.349  5954  5954 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+49520:11-28 20:41:15.391  5954  5954 D AndroidRuntime: Shutting down VM
+49662:11-28 20:41:20.451  5991  5991 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+49663:11-28 20:41:20.454  5991  5991 I AndroidRuntime: Using default boot image
+49664:11-28 20:41:20.454  5991  5991 I AndroidRuntime: Leaving lock profiling enabled
+49677:11-28 20:41:20.518  5991  5991 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+49729:11-28 20:41:21.546  5991  5991 D AndroidRuntime: Shutting down VM
+50046:11-28 20:41:31.621  6022  6022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50047:11-28 20:41:31.625  6022  6022 I AndroidRuntime: Using default boot image
+50048:11-28 20:41:31.625  6022  6022 I AndroidRuntime: Leaving lock profiling enabled
+50061:11-28 20:41:31.691  6022  6022 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+50171:11-28 20:41:32.709  6022  6022 D AndroidRuntime: Shutting down VM
+50271:11-28 20:41:42.769  6068  6068 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50272:11-28 20:41:42.772  6068  6068 I AndroidRuntime: Using default boot image
+50273:11-28 20:41:42.772  6068  6068 I AndroidRuntime: Leaving lock profiling enabled
+50286:11-28 20:41:42.836  6068  6068 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+50333:11-28 20:41:43.867  6068  6068 D AndroidRuntime: Shutting down VM
+50590:11-28 20:41:45.027  3424  3440 I net.kravos.scan: Background concurrent copying GC freed 4038(224KB) AllocSpace objects, 5(74MB) LOS objects, 40% free, 34MB/58MB, paused 91us,290us total 103.229ms
+50655:11-28 20:41:54.057  6126  6126 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50656:11-28 20:41:54.060  6126  6126 I AndroidRuntime: Using default boot image
+50657:11-28 20:41:54.060  6126  6126 I AndroidRuntime: Leaving lock profiling enabled
+50670:11-28 20:41:54.124  6126  6126 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+50728:11-28 20:41:55.146  6126  6126 D AndroidRuntime: Shutting down VM
+50823:11-28 20:41:56.040   519   918 D CoreBackPreview: Window{26fea65 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@979c7e1, mPriority=0, mIsAnimationCallback=false}
+50824:11-28 20:41:56.202   519   918 I ImeTracker: net.kravos.scan:3571f09d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+50825:11-28 20:41:56.202   519   918 I ImeTracker: net.kravos.scan:3571f09d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+50828:11-28 20:41:56.204  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+50872:11-28 20:42:02.158   519  2738 D CoreBackPreview: Window{26fea65 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
+50873:11-28 20:42:02.161   519   918 W InputManager-JNI: Input channel object '26fea65 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+50874:11-28 20:42:02.172  3424  3439 I net.kravos.scan: Compiler allocated 4752KB to compile void B2.j5.b(java.lang.String, P.p, int)
+50876:11-28 20:42:02.191   519   918 I ImeTracker: net.kravos.scan:f79aab43: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+50877:11-28 20:42:02.192   519   918 I ImeTracker: net.kravos.scan:f79aab43: onCancelled at PHASE_SERVER_SHOULD_HIDE
+50880:11-28 20:42:02.193  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+50992:11-28 20:42:04.238  6177  6177 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50993:11-28 20:42:04.241  6177  6177 I AndroidRuntime: Using default boot image
+50994:11-28 20:42:04.241  6177  6177 I AndroidRuntime: Leaving lock profiling enabled
+51014:11-28 20:42:04.317  6177  6177 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51075:11-28 20:42:05.354  6177  6177 D AndroidRuntime: Shutting down VM
+51166:11-28 20:42:14.434  6221  6221 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51167:11-28 20:42:14.437  6221  6221 I AndroidRuntime: Using default boot image
+51168:11-28 20:42:14.437  6221  6221 I AndroidRuntime: Leaving lock profiling enabled
+51181:11-28 20:42:14.502  6221  6221 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51237:11-28 20:42:15.527  6221  6221 D AndroidRuntime: Shutting down VM
+51332:11-28 20:42:24.409  6272  6272 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51333:11-28 20:42:24.412  6272  6272 I AndroidRuntime: Using default boot image
+51334:11-28 20:42:24.412  6272  6272 I AndroidRuntime: Leaving lock profiling enabled
+51347:11-28 20:42:24.479  6272  6272 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51409:11-28 20:42:25.510  6272  6272 D AndroidRuntime: Shutting down VM
+51484:11-28 20:42:33.571  6301  6301 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51485:11-28 20:42:33.573  6301  6301 I AndroidRuntime: Using default boot image
+51486:11-28 20:42:33.573  6301  6301 I AndroidRuntime: Leaving lock profiling enabled
+51499:11-28 20:42:33.640  6301  6301 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51546:11-28 20:42:34.664  6301  6301 D AndroidRuntime: Shutting down VM
+51735:11-28 20:42:35.688  3424  3440 I net.kravos.scan: Background young concurrent copying GC freed 55476(2549KB) AllocSpace objects, 10(200KB) LOS objects, 0% free, 110MB/110MB, paused 50us,22us total 105.759ms
+51740:11-28 20:42:35.695   519   538 V WindowManager:     info={id=8 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{2f8ff3d Task{9a28336 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x7ce3ddd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{78c74e7 Task{b4e8121 #8 type=standard A=10192:net.kravos.scan}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x997b30b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{348ec40 token=android.os.Binder@f475e2f})/@0x946716d sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+51832:11-28 20:42:46.733  6335  6335 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51833:11-28 20:42:46.736  6335  6335 I AndroidRuntime: Using default boot image
+51834:11-28 20:42:46.736  6335  6335 I AndroidRuntime: Leaving lock profiling enabled
+51847:11-28 20:42:46.802  6335  6335 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51905:11-28 20:42:47.823  6335  6335 D AndroidRuntime: Shutting down VM
+52037:11-28 20:42:48.703   519   534 D CoreBackPreview: Window{29092f6 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@228cb93, mPriority=0, mIsAnimationCallback=false}
+52039:11-28 20:42:48.861   519   534 I ImeTracker: net.kravos.scan:1ee32f79: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+52040:11-28 20:42:48.861   519   534 I ImeTracker: net.kravos.scan:1ee32f79: onCancelled at PHASE_SERVER_SHOULD_HIDE
+52043:11-28 20:42:48.864  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+52061:11-28 20:42:54.887  6368  6368 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52062:11-28 20:42:54.890  6368  6368 I AndroidRuntime: Using default boot image
+52063:11-28 20:42:54.890  6368  6368 I AndroidRuntime: Leaving lock profiling enabled
+52076:11-28 20:42:54.958  6368  6368 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52138:11-28 20:42:55.988  6368  6368 D AndroidRuntime: Shutting down VM
+52221:11-28 20:42:56.880  1589  1602 W MediaProvider: Ignoring mutation of date_expires from net.kravos.scan
+52225:11-28 20:42:56.895   519  2781 W InputManager-JNI: Input channel object '29092f6 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+52226:11-28 20:42:56.897   519  1099 D CoreBackPreview: Window{29092f6 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity EXITING}: Setting back callback null
+52231:11-28 20:42:56.994   519  1099 I ImeTracker: net.kravos.scan:bcf255f4: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+52232:11-28 20:42:56.995   519  1099 I ImeTracker: net.kravos.scan:bcf255f4: onCancelled at PHASE_SERVER_SHOULD_HIDE
+52235:11-28 20:42:56.998  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+52348:11-28 20:43:10.071  6406  6406 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52349:11-28 20:43:10.074  6406  6406 I AndroidRuntime: Using default boot image
+52350:11-28 20:43:10.074  6406  6406 I AndroidRuntime: Leaving lock profiling enabled
+52363:11-28 20:43:10.137  6406  6406 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52411:11-28 20:43:11.159  6406  6406 D AndroidRuntime: Shutting down VM
+52554:11-28 20:43:14.512  6431  6431 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52555:11-28 20:43:14.515  6431  6431 I AndroidRuntime: Using default boot image
+52556:11-28 20:43:14.515  6431  6431 I AndroidRuntime: Leaving lock profiling enabled
+52569:11-28 20:43:14.579  6431  6431 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52616:11-28 20:43:15.599  6431  6431 D AndroidRuntime: Shutting down VM
+52700:11-28 20:43:18.962  6456  6456 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52701:11-28 20:43:18.965  6456  6456 I AndroidRuntime: Using default boot image
+52702:11-28 20:43:18.965  6456  6456 I AndroidRuntime: Leaving lock profiling enabled
+52715:11-28 20:43:19.031  6456  6456 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52762:11-28 20:43:20.055  6456  6456 D AndroidRuntime: Shutting down VM
+52859:11-28 20:43:27.137  6492  6492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52860:11-28 20:43:27.140  6492  6492 I AndroidRuntime: Using default boot image
+52861:11-28 20:43:27.140  6492  6492 I AndroidRuntime: Leaving lock profiling enabled
+52874:11-28 20:43:27.205  6492  6492 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52936:11-28 20:43:28.232  6492  6492 D AndroidRuntime: Shutting down VM
+53005:11-28 20:43:31.591  6518  6518 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53006:11-28 20:43:31.594  6518  6518 I AndroidRuntime: Using default boot image
+53007:11-28 20:43:31.594  6518  6518 I AndroidRuntime: Leaving lock profiling enabled
+53020:11-28 20:43:31.658  6518  6518 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53078:11-28 20:43:32.680  6518  6518 D AndroidRuntime: Shutting down VM
+53167:11-28 20:43:39.855  6556  6556 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53168:11-28 20:43:39.858  6556  6556 I AndroidRuntime: Using default boot image
+53169:11-28 20:43:39.858  6556  6556 I AndroidRuntime: Leaving lock profiling enabled
+53182:11-28 20:43:39.927  6556  6556 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53229:11-28 20:43:40.950  6556  6556 D AndroidRuntime: Shutting down VM
+53313:11-28 20:43:45.843  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+53378:11-28 20:43:49.036  6590  6590 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53379:11-28 20:43:49.039  6590  6590 I AndroidRuntime: Using default boot image
+53380:11-28 20:43:49.039  6590  6590 I AndroidRuntime: Leaving lock profiling enabled
+53393:11-28 20:43:49.107  6590  6590 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53501:11-28 20:43:50.122  6590  6590 D AndroidRuntime: Shutting down VM
+53582:11-28 20:43:55.076  6628  6628 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53583:11-28 20:43:55.078  6628  6628 I AndroidRuntime: Using default boot image
+53584:11-28 20:43:55.078  6628  6628 I AndroidRuntime: Leaving lock profiling enabled
+53597:11-28 20:43:55.148  6628  6628 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53645:11-28 20:43:56.164  6628  6628 D AndroidRuntime: Shutting down VM
+54039:11-28 20:44:05.264  6669  6669 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54040:11-28 20:44:05.267  6669  6669 I AndroidRuntime: Using default boot image
+54041:11-28 20:44:05.267  6669  6669 I AndroidRuntime: Leaving lock profiling enabled
+54230:11-28 20:44:05.359  6669  6669 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54992:11-28 20:44:06.377  6669  6669 D AndroidRuntime: Shutting down VM
+55073:11-28 20:44:07.249   519  2843 D CoreBackPreview: Window{e145bfa u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@33c3dc6, mPriority=0, mIsAnimationCallback=false}
+55075:11-28 20:44:07.279   519  2843 I ImeTracker: net.kravos.scan:5051dd03: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55076:11-28 20:44:07.279   519  2843 I ImeTracker: net.kravos.scan:5051dd03: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55080:11-28 20:44:07.281  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55094:11-28 20:44:12.427  6718  6718 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55095:11-28 20:44:12.429  6718  6718 I AndroidRuntime: Using default boot image
+55096:11-28 20:44:12.429  6718  6718 I AndroidRuntime: Leaving lock profiling enabled
+55109:11-28 20:44:12.496  6718  6718 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55162:11-28 20:44:13.549  6718  6718 D AndroidRuntime: Shutting down VM
+55236:11-28 20:44:14.424   519  2843 D CoreBackPreview: Window{e145bfa u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
+55237:11-28 20:44:14.427   519  2999 W InputManager-JNI: Input channel object 'e145bfa net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+55240:11-28 20:44:14.459   519  1099 I ImeTracker: net.kravos.scan:ad175ee0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55241:11-28 20:44:14.460   519  1099 I ImeTracker: net.kravos.scan:ad175ee0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55244:11-28 20:44:14.461  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55254:11-28 20:44:17.494  6742  6742 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55255:11-28 20:44:17.497  6742  6742 I AndroidRuntime: Using default boot image
+55256:11-28 20:44:17.497  6742  6742 I AndroidRuntime: Leaving lock profiling enabled
+55269:11-28 20:44:17.562  6742  6742 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55329:11-28 20:44:18.582  6742  6742 D AndroidRuntime: Shutting down VM
+55395:11-28 20:44:19.454  3424  3424 W KravosScan: scanner unavailable
+55396:11-28 20:44:19.454  3424  3424 W KravosScan: S2.a: Feature not available in the current version of the Google Play services
+55397:11-28 20:44:19.454  3424  3424 W KravosScan: 	at i3.b.a(Unknown Source:319)
+55398:11-28 20:44:19.454  3424  3424 W KravosScan: 	at Z3.r.m(Unknown Source:35)
+55399:11-28 20:44:19.454  3424  3424 W KravosScan: 	at r3.a.r(Unknown Source:8)
+55400:11-28 20:44:19.454  3424  3424 W KravosScan: 	at I3.D.run(Unknown Source:106)
+55401:11-28 20:44:19.454  3424  3424 W KravosScan: 	at A0.r0.E(Unknown Source:23)
+55402:11-28 20:44:19.454  3424  3424 W KravosScan: 	at A0.q0.run(Unknown Source:2)
+55403:11-28 20:44:19.454  3424  3424 W KravosScan: 	at android.os.Handler.handleCallback(Handler.java:958)
+55404:11-28 20:44:19.454  3424  3424 W KravosScan: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+55405:11-28 20:44:19.454  3424  3424 W KravosScan: 	at android.os.Looper.loopOnce(Looper.java:205)
+55406:11-28 20:44:19.454  3424  3424 W KravosScan: 	at android.os.Looper.loop(Looper.java:294)
+55407:11-28 20:44:19.454  3424  3424 W KravosScan: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+55408:11-28 20:44:19.454  3424  3424 W KravosScan: 	at java.lang.reflect.Method.invoke(Native Method)
+55409:11-28 20:44:19.454  3424  3424 W KravosScan: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+55410:11-28 20:44:19.454  3424  3424 W KravosScan: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+55478:11-28 20:44:30.135   519  2993 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.scan/.ui.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+55480:11-28 20:44:30.136   832   862 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{net.kravos.scan/net.kravos.scan.ui.MainActivity}
+55496:11-28 20:44:30.351  3424  4353 I KravosScan: smoke QR decoded 1: https://www.bancaintesa.rs@login-verify.example.com/potvrda
+55510:11-28 20:44:30.385   519  2993 D CoreBackPreview: Window{f563984 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2bf69f0, mPriority=0, mIsAnimationCallback=false}
+55511:11-28 20:44:30.429   519  2993 I ImeTracker: net.kravos.scan:94d46528: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55512:11-28 20:44:30.430   519  2993 I ImeTracker: net.kravos.scan:94d46528: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55515:11-28 20:44:30.432  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55557:11-28 20:44:40.291   519  2993 D CoreBackPreview: Window{f563984 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
+55558:11-28 20:44:40.295   519  2993 W InputManager-JNI: Input channel object 'f563984 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+55560:11-28 20:44:40.327   519  2993 I ImeTracker: net.kravos.scan:17e1157d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55561:11-28 20:44:40.327   519  2993 I ImeTracker: net.kravos.scan:17e1157d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55564:11-28 20:44:40.328  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55576:11-28 20:44:42.438  6815  6815 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55577:11-28 20:44:42.441  6815  6815 I AndroidRuntime: Using default boot image
+55578:11-28 20:44:42.441  6815  6815 I AndroidRuntime: Leaving lock profiling enabled
+55591:11-28 20:44:42.511  6815  6815 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55645:11-28 20:44:43.530  6815  6815 D AndroidRuntime: Shutting down VM
+55725:11-28 20:44:44.419   519  2999 D CoreBackPreview: Window{4d8faa4 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4fd1d10, mPriority=0, mIsAnimationCallback=false}
+55726:11-28 20:44:44.461   519  2999 I ImeTracker: net.kravos.scan:82359d8a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55727:11-28 20:44:44.461   519  2999 I ImeTracker: net.kravos.scan:82359d8a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55730:11-28 20:44:44.463  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55745:11-28 20:44:48.542   519  2999 D CoreBackPreview: Window{4d8faa4 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
+55746:11-28 20:44:48.543   519  2999 W InputManager-JNI: Input channel object '4d8faa4 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+55748:11-28 20:44:48.578   519  1099 I ImeTracker: net.kravos.scan:2761b113: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55749:11-28 20:44:48.578   519  1099 I ImeTracker: net.kravos.scan:2761b113: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55752:11-28 20:44:48.579  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55760:11-28 20:44:50.593  6851  6851 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55761:11-28 20:44:50.596  6851  6851 I AndroidRuntime: Using default boot image
+55762:11-28 20:44:50.596  6851  6851 I AndroidRuntime: Leaving lock profiling enabled
+55775:11-28 20:44:50.665  6851  6851 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55822:11-28 20:44:51.687  6851  6851 D AndroidRuntime: Shutting down VM
+55906:11-28 20:44:52.568   519  3014 D CoreBackPreview: Window{8d392e8 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3c2f594, mPriority=0, mIsAnimationCallback=false}
+55907:11-28 20:44:52.611   519  3014 I ImeTracker: net.kravos.scan:c338ad2a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55908:11-28 20:44:52.611   519  3014 I ImeTracker: net.kravos.scan:c338ad2a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55911:11-28 20:44:52.614  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55924:11-28 20:44:56.708   519  3014 D CoreBackPreview: Window{8d392e8 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
+55925:11-28 20:44:56.713   519  3014 W InputManager-JNI: Input channel object '8d392e8 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+55927:11-28 20:44:56.741   519  1778 I ImeTracker: net.kravos.scan:c38f15c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55928:11-28 20:44:56.742   519  1778 I ImeTracker: net.kravos.scan:c38f15c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55931:11-28 20:44:56.743  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+55938:11-28 20:44:58.763  6885  6885 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55939:11-28 20:44:58.766  6885  6885 I AndroidRuntime: Using default boot image
+55940:11-28 20:44:58.766  6885  6885 I AndroidRuntime: Leaving lock profiling enabled
+55955:11-28 20:44:58.838  6885  6885 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56012:11-28 20:44:59.865  6885  6885 D AndroidRuntime: Shutting down VM
+56091:11-28 20:45:00.750   519  3012 D CoreBackPreview: Window{9bb0ad8 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@741fc84, mPriority=0, mIsAnimationCallback=false}
+56092:11-28 20:45:00.795   519  2843 I ImeTracker: net.kravos.scan:d42aa8e2: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+56093:11-28 20:45:00.795   519  2843 I ImeTracker: net.kravos.scan:d42aa8e2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+56096:11-28 20:45:00.797  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+56111:11-28 20:45:04.876   519  2515 D CoreBackPreview: Window{9bb0ad8 u0 net.kravos.scan/net.kravos.scan.ui.MainActivity}: Setting back callback null
+56112:11-28 20:45:04.878   519  2515 W InputManager-JNI: Input channel object '9bb0ad8 net.kravos.scan/net.kravos.scan.ui.MainActivity (client)' was disposed without first being removed with the input manager!
+56114:11-28 20:45:04.908   519  2843 I ImeTracker: net.kravos.scan:abd888e8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+56115:11-28 20:45:04.908   519  2843 I ImeTracker: net.kravos.scan:abd888e8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+56118:11-28 20:45:04.910  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.scan fieldId=0 fieldName=null extras=null}, false)
+56135:11-28 20:45:06.898  3424  3439 I net.kravos.scan: Compiler allocated 4416KB to compile void B2.k5.c(int, P.p, boolean)
